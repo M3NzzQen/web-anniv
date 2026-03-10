@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Website anniversary romantis untuk GitHub Pages" />
+  <title>Our Anniversary 💖</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="overlay"></div>
+    <nav class="top-nav">
+      <h1>Happy Anniversary, Sayang ✨</h1>
+      <button id="musicToggle" class="btn" aria-label="Putar atau jeda musik">▶ Putar Musik</button>
+    </nav>
+    <div class="hero-content">
+      <p class="intro">Satu halaman kecil untuk merayakan perjalanan kita yang indah.</p>
+      <a class="btn" href="#gallery">Lihat Kenangan</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="story" class="card section">
+      <h2>Cerita Kita</h2>
+      <p>
+        Dari obrolan sederhana sampai jadi cerita paling berharga, setiap hari bersamamu selalu punya arti.
+        Halaman ini bisa kamu isi dengan momen-momen spesial: foto, lagu favorit, dan pesan cinta.
+      </p>
+    </section>
+
+    <section id="gallery" class="section">
+      <h2>Galeri Kenangan</h2>
+      <div class="gallery-grid">
+        <figure class="photo-card">
+          <img src="assets/images/photo-1.svg" alt="Kenangan foto 1" loading="lazy" />
+          <figcaption>Kencan Pertama 🌸</figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="assets/images/photo-2.svg" alt="Kenangan foto 2" loading="lazy" />
+          <figcaption>Liburan Bareng 🌊</figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="assets/images/photo-3.svg" alt="Kenangan foto 3" loading="lazy" />
+          <figcaption>Momen Favorit ⭐</figcaption>
+        </figure>
+      </div>
+      <p class="hint">Ganti file <code>photo-1.svg</code>, <code>photo-2.svg</code>, dan <code>photo-3.svg</code> di folder <code>assets/images</code>.</p>
+    </section>
+
+    <section class="card section timeline">
+      <h2>Timeline Cinta</h2>
+      <ul>
+        <li><span>01 Jan 2024</span> — Pertama kali kenal.</li>
+        <li><span>14 Feb 2024</span> — Kencan pertama.</li>
+        <li><span>10 Mar 2026</span> — Anniversary website ini dibuat 💝.</li>
+      </ul>
+    </section>
+
+    <section class="card section">
+      <h2>Pesan Untukmu</h2>
+      <blockquote>
+        "Terima kasih sudah jadi rumah paling hangat untuk hatiku."
+      </blockquote>
+    </section>
+  </main>
+
+  <footer>
+    <p>Dibuat dengan ❤️ untuk hari spesial kita.</p>
+  </footer>
+
+  <audio id="bgMusic" loop>
+    <source src="assets/audio/romantic-song.mp3" type="audio/mpeg" />
+    Browser kamu belum mendukung audio.
+  </audio>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
